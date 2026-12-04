@@ -1117,7 +1117,7 @@ const MT_BRANCHES = [
   { name: 'Kochi', location: 'Kerala', href: '/contact.html#branch-kochi' },
   { name: 'Nagercoil', location: 'Tamil Nadu', href: '/contact.html#branch-nagercoil' },
   { name: 'Madurai', location: 'Tamil Nadu', href: '/contact.html#branch-madurai' },
-  { name: 'Tirunelveli', location: 'Tamil Nadu', href: '/contact.html#branch-tirunelveli' },
+  { name: 'Marthandam', location: 'Tamil Nadu', href: '/contact.html#branch-marthandam' },
   { name: 'Chennai', location: 'Tamil Nadu', href: '/contact.html#branch-chennai' }
 ];
 

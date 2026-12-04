@@ -348,7 +348,7 @@ const contactHtml = `<!DOCTYPE html>
                             </div>
                         </div>
 
-                        <!-- Tirunelveli Branch -->
+                        <!-- Marthandam Branch -->
                         <div class="bg-white rounded-3xl p-6 lg:p-8 border border-gray-100 shadow-md hover:shadow-xl hover:border-gray-300 transition-all duration-300 relative group flex flex-col justify-between" data-aos="fade-up" data-aos-delay="250">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
@@ -359,14 +359,14 @@ const contactHtml = `<!DOCTYPE html>
                                         <i class="fi fi-rr-marker text-lg"></i>
                                     </div>
                                 </div>
-                                <h3 class="text-xl font-bold text-gray-900 font-[Quicksand] mb-2">Tirunelveli</h3>
+                                <h3 class="text-xl font-bold text-gray-900 font-[Quicksand] mb-2">Marthandam</h3>
                                 <p class="text-xs font-bold text-gray-500 font-dm-sans uppercase tracking-wider mb-3">Tamil Nadu, India</p>
                                 <p class="text-gray-600 text-sm font-dm-sans leading-relaxed">
-                                    55 C, 1st Floor, S.N High Road, near Raja Hotel, Tirunelveli Town, Tirunelveli, Tamil Nadu 627001
+                                    1st Floor, Vasantham Towers, near Nallaperumal Textiles, Marthandam, Tamil Nadu 629165
                                 </p>
                             </div>
                             <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
-                                <a href="https://maps.google.com/?q=55+C,+1st+Floor,+S.N+High+Road,+near+Raja+Hotel,+Tirunelveli+Town,+Tirunelveli,+Tamil+Nadu+627001" target="_blank" class="inline-flex items-center text-xs font-bold text-gray-900 hover:text-red-600 transition-colors font-dm-sans">
+                                <a href="https://maps.google.com/?q=1st+Floor,+Vasantham+Towers,+near+Nallaperumal+Textiles,+Marthandam,+Tamil+Nadu+629165" target="_blank" class="inline-flex items-center text-xs font-bold text-gray-900 hover:text-red-600 transition-colors font-dm-sans">
                                     Get Directions <i class="fi fi-rr-arrow-right ml-1.5"></i>
                                 </a>
                             </div>
